@@ -17,7 +17,7 @@
 <br/>
 
 <!-- ANIMATED SUBTITLE -->
-<svg width="650" height="30" viewBox="0 0 650 30" xmlns="http://www.w3.org/2000/svg">
+<svg width="860" height="30" viewBox="0 0 860 30" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="subtitle-grad" x1="0%" y1="0%" x2="100%" y2="0%">
       <animate attributeName="x1" values="0%;100%;0%" dur="4s" repeatCount="indefinite"/>
@@ -27,8 +27,8 @@
       <stop offset="100%" stop-color="#7C3AED"/>
     </linearGradient>
   </defs>
-  <text x="325" y="20" text-anchor="middle" fill="url(#subtitle-grad)" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="500" letter-spacing="1.5">
-    PRINCIPAL PRODUCT MANAGER · PHYSICAL AI · DIGITAL TWIN · ENTERPRISE PLATFORMS
+  <text x="430" y="20" text-anchor="middle" fill="url(#subtitle-grad)" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="500" letter-spacing="1.5">
+    DISTINGUISHED PRODUCT MANAGER · PHYSICAL AI · DIGITAL TWIN · ENTERPRISE PLATFORMS
   </text>
 </svg>
 
@@ -36,7 +36,7 @@
 
 <!-- QUICK STATS ROW -->
 <p>
-  <img src="https://img.shields.io/badge/%F0%9F%8F%97%EF%B8%8F%20Fortune%2010-Principal%20PM-7C3AED?style=for-the-badge&amp;logoColor=white" alt="Fortune 10"/>
+  <img src="https://img.shields.io/badge/%F0%9F%8F%97%EF%B8%8F%20Walmart-Distinguished%20PM-7C3AED?style=for-the-badge&amp;logoColor=white" alt="Walmart"/>
   <img src="https://img.shields.io/badge/%F0%9F%A4%96%20AI-Production%20RAG%20%26%20Agents-EC4899?style=for-the-badge" alt="AI"/>
   <img src="https://img.shields.io/badge/%F0%9F%93%88%20Impact-Enterprise%20Scale-10B981?style=for-the-badge" alt="Impact"/>
   <img src="https://img.shields.io/badge/%F0%9F%8F%86%20XP-18%2B%20Years-3B82F6?style=for-the-badge" alt="Experience"/>
@@ -64,12 +64,12 @@
 > **Product + AI leader who doesn't just *talk* about AI — I build it.**  
 > 18+ years of launching platforms, scaling operations, and shipping production AI systems.
 
-I'm a **Principal Product Manager at a Fortune 10 company** leading **Physical AI, Digital Twin, and Predictive Analytics** platforms across thousands of locations globally. What makes me different? I don't just write PRDs — I write code that ships.
+I'm a **Distinguished Product Manager at Walmart** leading **Physical AI, Digital Twin, and Predictive Analytics** platforms across thousands of locations globally. What makes me different? I don't just write PRDs — I write code that ships.
 
 ```python
 class James:
     def __init__(self):
-        self.role           = "Principal Product Manager @ Fortune 10"
+        self.role           = "Distinguished Product Manager @ Walmart"
         self.superpowers    = ["Physical AI", "Digital Twin", "RAG", "Agents"]
         self.ai_stack       = ["FAISS", "TensorFlow Lite", "LoRA/QLoRA", "Embeddings"]
         self.impact         = "Enterprise-scale platforms"
@@ -232,7 +232,7 @@ timeline
               : Product & engineering leadership
               : Launched consumer platforms, satellite fleets
     2021-now  : Fortune 10
-              : Principal Product Manager
+              : Distinguished Product Manager
               : Physical AI, Digital Twin, RAG
     2021-now  : Independent Consulting
               : AI strategy & implementation
