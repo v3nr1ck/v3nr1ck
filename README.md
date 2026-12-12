@@ -17,7 +17,7 @@
 <br/>
 
 <!-- ANIMATED SUBTITLE -->
-<svg width="860" height="30" viewBox="0 0 860 30" xmlns="http://www.w3.org/2000/svg">
+<svg width="860" height="52" viewBox="0 0 860 52" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="subtitle-grad" x1="0%" y1="0%" x2="100%" y2="0%">
       <animate attributeName="x1" values="0%;100%;0%" dur="4s" repeatCount="indefinite"/>
@@ -27,8 +27,11 @@
       <stop offset="100%" stop-color="#7C3AED"/>
     </linearGradient>
   </defs>
-  <text x="430" y="20" text-anchor="middle" fill="url(#subtitle-grad)" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="500" letter-spacing="1.5">
+  <text x="430" y="18" text-anchor="middle" fill="url(#subtitle-grad)" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="500" letter-spacing="1.5">
     DISTINGUISHED PRODUCT MANAGER · PHYSICAL AI · DIGITAL TWIN · ENTERPRISE PLATFORMS
+  </text>
+  <text x="430" y="42" text-anchor="middle" fill="#9CA3AF" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600" letter-spacing="1.2">
+    DIRECTOR-LEVEL INDIVIDUAL CONTRIBUTOR AT WALMART
   </text>
 </svg>
 
@@ -64,12 +67,13 @@
 > **Product + AI leader who doesn't just *talk* about AI — I build it.**  
 > 18+ years of launching platforms, scaling operations, and shipping production AI systems.
 
-I'm a **Distinguished Product Manager at Walmart** leading **Physical AI, Digital Twin, and Predictive Analytics** platforms across thousands of locations globally. What makes me different? I don't just write PRDs — I write code that ships.
+I'm a **Distinguished Product Manager at Walmart**, a director-level individual contributor, leading **Physical AI, Digital Twin, and Predictive Analytics** platforms across thousands of locations globally. What makes me different? I don't just write PRDs — I write code that ships.
 
 ```python
 class James:
     def __init__(self):
         self.role           = "Distinguished Product Manager @ Walmart"
+        self.level          = "Director-level individual contributor"
         self.superpowers    = ["Physical AI", "Digital Twin", "RAG", "Agents"]
         self.ai_stack       = ["FAISS", "TensorFlow Lite", "LoRA/QLoRA", "Embeddings"]
         self.impact         = "Enterprise-scale platforms"
@@ -233,6 +237,7 @@ timeline
               : Launched consumer platforms, satellite fleets
     2021-now  : Fortune 10
               : Distinguished Product Manager
+              : Director-level individual contributor
               : Physical AI, Digital Twin, RAG
     2021-now  : Independent Consulting
               : AI strategy & implementation
